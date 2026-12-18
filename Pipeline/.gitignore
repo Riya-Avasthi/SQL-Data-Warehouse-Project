@@ -1,0 +1,9 @@
+# Environment variables and credentials
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Pipeline logs
+logs/*.log
