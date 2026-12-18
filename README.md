@@ -74,7 +74,7 @@ This project follows the **Medallion Architecture**, organizing data into three 
 
 The following diagram illustrates the end-to-end data flow across the Bronze, Silver, and Gold layers.
 
-![Data Warehouse Architecture]\(Docs\Data Architechture Diagram.png)
+![Data Warehouse Architecture](<Docs/Data Architechture Diagram.png>)
 
 ### Layer Description
 
