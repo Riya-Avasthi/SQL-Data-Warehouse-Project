@@ -229,9 +229,6 @@ BEGIN
 		PRINT 'Error Message' + CAST(ERROR_NUMBER() AS NVARCHAR);
 		PRINT 'Error Message' + CAST(ERROR_STATE() AS NVARCHAR);
 		PRINT '=================================================';
+		THROW;
     END CATCH
 END
-
-
---Execute the Stored Procedure
-EXEC silver.load_silver;
